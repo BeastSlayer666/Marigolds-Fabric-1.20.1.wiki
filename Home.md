@@ -21,7 +21,7 @@ Using a marigold in a suspicious stew recipe gives the player the "glowing" effe
 
 ### Composting:
 Placing a marigold in a composter has a 65% chance of increasing the compost level by 1.
-When a stack of cornflowers is composted, it yields an average of 5.94 bone meal.
+When a stack of Marigolds is composted, it yields an average of 5.94 bone meal.
 
 ### Bees:
 Bees pollinate with marigolds, enhancing the honey level in beehives and bee nests by 1.
